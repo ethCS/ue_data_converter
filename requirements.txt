@@ -1,0 +1,5 @@
+PySide6>=6.5.0
+pyshp>=2.3.0
+shapely>=2.0.0
+pyproj>=3.5.0
+pyinstaller>=5.0.0
